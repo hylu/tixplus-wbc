@@ -1,0 +1,13 @@
+# WBC 2026 Ticket Monitor Dependencies
+
+# Async HTTP client
+aiohttp==3.9.1
+
+# YAML configuration parser
+PyYAML==6.0.1
+
+# Date/time utilities
+python-dateutil==2.8.2
+
+# Retry logic with exponential backoff
+tenacity==8.2.3
